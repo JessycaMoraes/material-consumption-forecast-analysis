@@ -107,7 +107,7 @@ Erros de previsão podem gerar:
 
 Este projeto inclui uma análise com foco em negócio e recomendações estratégicas:
 
-📥 Ver apresentação: `presentation_pt.pdf`
+📥 Ver apresentação: `./presentation_pt.pdf`
 
 ---
 
